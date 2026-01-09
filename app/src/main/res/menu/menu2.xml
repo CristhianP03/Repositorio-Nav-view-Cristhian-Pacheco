@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/menu_seccion_1"
+            android:icon="@drawable/img_4"
+            android:title="Cliente" />
+
+        <item
+            android:id="@+id/menu_seccion_2"
+            android:icon="@drawable/img_5"
+            android:title="Producto" />
+
+        <item
+            android:id="@+id/menu_seccion_3"
+            android:icon="@drawable/img_6"
+            android:title="Proveedor" />
+    </group>
+
+    <item android:title="Otras Opciones">
+        <menu>
+            <item
+                android:id="@+id/menu_opcion_1"
+                android:icon="@drawable/menu"
+                android:title="Opción 1" />
+
+            <item
+                android:id="@+id/menu_opcion_2"
+                android:icon="@drawable/menu"
+                android:title="Opción 2" />
+        </menu>
+    </item>
+
+</menu>
